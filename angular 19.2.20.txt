@@ -1,0 +1,41 @@
+Angular 19.2.2 -- (https://angular.dev/overview)
+Components(4 files will generate by default),HMR(Hot Module replacement)
+Templet(import,selector,(templetUrl,styleUrl-inline,external and global),standalone)
+directives(structural(*ngIf,*ngfor,*ngswitch) and attribute(ngstyle,ngclass,ngmodel))
+string interpolation,property binding,event binding,two way binding(property+event(banana box)),signals(data from ts to html templet)
+routing(without reloading the page,it redirects to other page(SPA))
+http client(api call from angular to server with respective api endpoint.)
+forms-reactive and templet based forms(half day)
+Crud operations(data from database to ui and vice versa)(Angular Client -> HTTP Request -> C# API -> Database -> C# API -> HTTP Response -> Angular Client)
+state management-(local,shared(rxjs)-observableSubject,global(ngrx-redux angular) (component -> dispatch(Action) -> Reducer -> New State -> Store -> View)
+rxjs-reactive extension javascript is js library used in angular(observable is like a promise) to extract data from server(used to handle asynchronous data from server)
+    -is installed by default while creating the angular project.
+(NGO403)Error occurred in crud is removed,(Observable,observer)
+--local storage
+--Pipes(Built-in Pipes (date,currency,slice etc.),Custom Pipes @Pipe(name and templet method),Pure vs Impure Pipes).
+--DependencyInjection(dependency provider,dependency consumer)
+
+FooFly-food delivery app(logo building)
+vscode
+nodejs
+angular 19.2.2
+create a project without inline templets
+
+--Home Page Layout(header,footer)-- Done
+--Items Page and restaurant Page(components creation,Data binding,usage of directives and forms,Main Layout,routing) -- Done
+--cart functionality -- pending(functionality-done,UI-pending)
+--signUp and Login functionality -- (UI Done,functionality pending)
+--reusability -- functionality done(need to develop for more components)
+--Need to complete pending UI in each Layout
+--use of API functionality -- (for getting current location I have used get request for the nominatim openstreetmap api by sending the latitude and longitude from navigator.geolocation)
+--search functionality & filter functionality  -- (Funtionality Done + UI pending)
+
+------------------------------------------------------
+
+Things need to learn
+
+--Lazy Loading & Module
+Architecture
+--Pipes not used frequently,so need to go through once
+--Angular Animations
+--Testing Components,Services,Forms using Jasmine & Karma TestBed Setup
